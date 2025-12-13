@@ -14,11 +14,11 @@
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
-      <module name="API-Gateway" target="8" />
-      <module name="EmailService" target="8" />
-      <module name="PostService" target="8" />
-      <module name="SvcRegistry" target="8" />
-      <module name="UserService" target="8" />
+      <module name="API-Gateway" target="1.8" />
+      <module name="EmailService" target="1.8" />
+      <module name="PostService" target="1.8" />
+      <module name="SvcRegistry" target="1.8" />
+      <module name="UserService" target="1.8" />
     </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
