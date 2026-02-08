@@ -1,4 +1,4 @@
-FROM openjdk:11
+FROM eclipse-temurin:11-jre
 
 ARG JAR_FILE=target/UserService-0.0.1-SNAPSHOT.jar
 

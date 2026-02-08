@@ -23,4 +23,6 @@ app.get('/private/:username', routes.privateAccount);
 app.get('/public/:username', routes.publicAccount)
 app.get('/addFriend/:userTo/:userFrom', routes.friendConfirm)
 
-app.listen(3001);
+app.listen(3001, () => {
+  console.log('Server running on http://localhost:3001');
+});

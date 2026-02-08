@@ -16,10 +16,10 @@ services:
       context: ./docker/mysql
     image: mysql-image
     #        environment:
-    #          - MYSQL_ROOT_PASSWORD=test
+    #          - MYSQL_ROOT_PASSWORD=jferguson-dev
     #          - MYSQL_DATABASE=InstantConnect
-    #          - MYSQL_USER=jferguson
-    #          - MYSQL_PASSWORD=test
+    #          - MYSQL_USER=root
+    #          - MYSQL_PASSWORD=jferguson-dev
     cap_add:
       - SYS_NICE
     ports:
@@ -33,7 +33,7 @@ services:
     #context: ./docker/mongodb
     #dockerfile: Dockerfile
     image: mongo:latest
-    container_name: instantconnect-mongo
+    container_name: InstantConnect-mongo
     environment:
       - MONGO_INITDB_DATABASE=InstantConnect
       - MONGO_INITDB_ROOT_USERNAME=test
@@ -58,8 +58,8 @@ services:
     environment:
       - DATABASE_HOST=mysql
       - DATABASE_NAME=InstantConnect
-      - DATABASE_USERNAME=jferguson
-      - DATABASE_PASSWORD=test
+      - DATABASE_USERNAME=root
+      - DATABASE_PASSWORD=jferguson-dev
 
   post-service:
     build:
@@ -72,13 +72,13 @@ services:
     ports:
       - "4005:8080"
     environment:
-      - MONGO_INITDB_DATABASE=instantconnect
+      - MONGO_INITDB_DATABASE=InstantConnect
       - MONGO_INITDB_ROOT_USERNAME=test
       - MONGO_INITDB_ROOT_PASSWORD=test
       - DATABASE_HOST=mysql
       - DATABASE_NAME=InstantConnect
-      - DATABASE_USERNAME=jferguson
-      - DATABASE_PASSWORD=test
+      - DATABASE_USERNAME=root
+      - DATABASE_PASSWORD=jferguson-dev
 
 
   api-service:
